@@ -1,4 +1,4 @@
-package com.moc.mazebank.Controllers.Admin;
+package com.moc.maxbank.Controllers.Admin;
 
 public class AdminController {
 }

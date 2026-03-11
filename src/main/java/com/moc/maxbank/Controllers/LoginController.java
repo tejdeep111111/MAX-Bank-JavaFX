@@ -1,4 +1,4 @@
-package com.moc.mazebank.Controllers;
+package com.moc.maxbank.Controllers;
 
 public class LoginController {
 }

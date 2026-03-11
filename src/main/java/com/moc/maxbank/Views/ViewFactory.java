@@ -1,4 +1,4 @@
-package com.moc.mazebank.Views;
+package com.moc.maxbank.Views;
 
 public class ViewFactory {
 }

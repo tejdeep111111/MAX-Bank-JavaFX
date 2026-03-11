@@ -1,4 +1,4 @@
-package com.moc.mazebank.Controllers.Client;
+package com.moc.maxbank.Controllers.Client;
 
 public class ClientController {
 }

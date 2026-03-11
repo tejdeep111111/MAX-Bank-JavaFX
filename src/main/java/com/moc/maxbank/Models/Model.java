@@ -1,4 +1,4 @@
-package com.moc.mazebank.Models;
+package com.moc.maxbank.Models;
 
 public class Model {
 }
